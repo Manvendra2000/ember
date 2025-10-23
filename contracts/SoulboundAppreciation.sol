@@ -80,7 +80,7 @@ contract SoulboundAppreciation is ERC721, Ownable {
         super._beforeTokenTransfer(from, to, tokenId, batchSize);
     }
     
-    function _burn(uint256 tokenId) internal override {
+    function _burn(uint256) internal override {
         revert("Soulbound: Token cannot be burned");
     }
     
