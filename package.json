@@ -1,0 +1,43 @@
+{
+  "name": "evvm-dapp",
+  "version": "1.0.0",
+  "description": "EVVM - Ephemeral Value, Visible Meaning. On-chain appreciation network.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "hardhat:compile": "hardhat compile",
+    "hardhat:deploy": "hardhat run scripts/deploy.js --network sepolia",
+    "hardhat:deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "hardhat:node": "hardhat node",
+    "hardhat:test": "hardhat test"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "ethers": "^6.7.0",
+    "wagmi": "^1.4.0",
+    "@wagmi/core": "^1.4.0",
+    "viem": "^1.10.0",
+    "@rainbow-me/rainbowkit": "^1.3.0",
+    "axios": "^1.6.0",
+    "lucide-react": "^0.292.0",
+    "tailwindcss": "^3.3.0",
+    "clsx": "^2.0.0",
+    "date-fns": "^2.30.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.17.0",
+    "@openzeppelin/contracts": "^4.9.3",
+    "dotenv": "^16.3.1",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31",
+    "typescript": "^5.2.0",
+    "@types/node": "^20.5.0",
+    "@types/react": "^18.2.0",
+    "pino-pretty": "^10.2.0"
+  }
+}
