@@ -87,6 +87,11 @@ const localhostChain: Chain = {
 const isLocalhost = typeof window !== "undefined" && window.location.hostname === "localhost";
 const chains = isLocalhost ? [localhostChain, sepolia] : [sepolia];
 
+const sepoliaRpcUrl = process.env.NEXT_PUBLIC_SEPOLIA_RPC_URL || 
+                     `https://sepolia.infura.io/v3/${process.env.YOUR_INFURA_KEY || 'YOUR_INFURA_KEY'}`;
+
+
+
 const { connectors } = getDefaultWallets({
   appName: "EVVM - Ephemeral Value, Visible Meaning",
   projectId: "evvm-dapp",
@@ -101,7 +106,7 @@ const config = createConfig({
     transport: http(
       isLocalhost
         ? "http://127.0.0.1:8545"
-        : "https://sepolia.infura.io/v3/YOUR_INFURA_KEY"
+        : sepoliaRpcUrl
     ),
   }),
 });
