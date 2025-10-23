@@ -154,4 +154,8 @@ contract EVVMCore is Ownable, ReentrancyGuard {
         }
         return burnTime - block.timestamp;
     }
+    
+    function getDailyBalance(address user) external view returns (uint256) {
+        return dailyBalance[user];
+    }
 }
