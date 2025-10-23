@@ -1,5 +1,12 @@
 require("@nomicfoundation/hardhat-toolbox");
-require("dotenv").config();
+const fs = require("fs");
+const path = require("path");
+const envLocalPath = path.resolve(__dirname, ".env.local");
+if (fs.existsSync(envLocalPath)) {
+  require("dotenv").config({ path: envLocalPath });
+} else {
+  require("dotenv").config();
+}
 
 module.exports = {
   solidity: {
